@@ -1,0 +1,32 @@
+{
+  "PPO": {
+    "train_mean": 0.0083,
+    "train_std": 0.268,
+    "test_mean": -0.0444,
+    "test_std": 0.0357
+  },
+  "PPO_ASYM": {
+    "train_mean": -0.5272,
+    "train_std": 0.3343,
+    "test_mean": -0.059,
+    "test_std": 0.0237
+  },
+  "A2C": {
+    "train_mean": -0.8131,
+    "train_std": 0.193,
+    "test_mean": -0.8446,
+    "test_std": 0.0512
+  },
+  "REINFORCE": {
+    "train_mean": -0.9184,
+    "train_std": 0.2335,
+    "test_mean": -0.8685,
+    "test_std": 0.0269
+  },
+  "DQN": {
+    "train_mean": 0.389,
+    "train_std": 0.2778,
+    "test_mean": -0.2052,
+    "test_std": 0.0454
+  }
+}

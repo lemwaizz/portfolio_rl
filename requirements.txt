@@ -1,0 +1,11 @@
+gymnasium==0.29.1
+stable-baselines3==2.3.2
+pygame==2.5.2
+numpy==1.26.4
+matplotlib==3.8.4
+torch==2.2.2
+pandas==2.2.2
+yfinance==0.2.40
+tensorboard==2.16.2
+shimmy>=0.2.1
+scipy==1.13.0

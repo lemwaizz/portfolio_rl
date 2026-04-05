@@ -1,0 +1,30 @@
+{
+  "algorithm": "PPO",
+  "assets": [
+    "AAPL",
+    "MSFT",
+    "GOOGL"
+  ],
+  "steps": 252,
+  "initial_capital": 10000.0,
+  "final_value": 18687.87,
+  "total_return_pct": 86.8787,
+  "total_reward": 0.37953,
+  "max_drawdown_pct": 55.4417,
+  "final_weights": {
+    "AAPL": 0.3206,
+    "MSFT": 0.6794,
+    "GOOGL": 0.0
+  },
+  "action_counts": {
+    "Buy AAPL": 12,
+    "Buy MSFT": 74,
+    "Buy GOOGL": 6,
+    "Sell AAPL": 6,
+    "Sell MSFT": 0,
+    "Sell GOOGL": 107,
+    "Rebalance": 2,
+    "Concentrate": 1,
+    "Hold": 44
+  }
+}

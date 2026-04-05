@@ -1,0 +1,122 @@
+[
+  {
+    "run": 1,
+    "lr": 0.001,
+    "gamma": 0.99,
+    "n_steps": 2048,
+    "ent": 0.0,
+    "note": "Baseline REINFORCE",
+    "algo": "REINFORCE",
+    "mean_reward": -1.04715,
+    "std_reward": 0.20582,
+    "timesteps": 200000
+  },
+  {
+    "run": 2,
+    "lr": 0.0005,
+    "gamma": 0.99,
+    "n_steps": 2048,
+    "ent": 0.0,
+    "note": "Lower LR \u2014 stable gradients",
+    "algo": "REINFORCE",
+    "mean_reward": -0.88612,
+    "std_reward": 0.09161,
+    "timesteps": 200000
+  },
+  {
+    "run": 3,
+    "lr": 0.002,
+    "gamma": 0.99,
+    "n_steps": 2048,
+    "ent": 0.0,
+    "note": "High LR \u2014 may diverge",
+    "algo": "REINFORCE",
+    "mean_reward": -1.45234,
+    "std_reward": 0.17716,
+    "timesteps": 200000
+  },
+  {
+    "run": 4,
+    "lr": 0.001,
+    "gamma": 0.95,
+    "n_steps": 2048,
+    "ent": 0.0,
+    "note": "Lower gamma \u2014 myopic",
+    "algo": "REINFORCE",
+    "mean_reward": -0.97806,
+    "std_reward": 0.20174,
+    "timesteps": 200000
+  },
+  {
+    "run": 5,
+    "lr": 0.001,
+    "gamma": 0.9,
+    "n_steps": 2048,
+    "ent": 0.0,
+    "note": "Very low gamma",
+    "algo": "REINFORCE",
+    "mean_reward": -1.13914,
+    "std_reward": 0.28166,
+    "timesteps": 200000
+  },
+  {
+    "run": 6,
+    "lr": 0.001,
+    "gamma": 0.99,
+    "n_steps": 1024,
+    "ent": 0.0,
+    "note": "Short trajectories",
+    "algo": "REINFORCE",
+    "mean_reward": -1.04419,
+    "std_reward": 0.21068,
+    "timesteps": 200000
+  },
+  {
+    "run": 7,
+    "lr": 0.001,
+    "gamma": 0.99,
+    "n_steps": 4096,
+    "ent": 0.0,
+    "note": "Long trajectories \u2014 lower variance",
+    "algo": "REINFORCE",
+    "mean_reward": -1.0276,
+    "std_reward": 0.26563,
+    "timesteps": 200000
+  },
+  {
+    "run": 8,
+    "lr": 0.001,
+    "gamma": 0.99,
+    "n_steps": 2048,
+    "ent": 0.01,
+    "note": "Small entropy bonus",
+    "algo": "REINFORCE",
+    "mean_reward": -1.04983,
+    "std_reward": 0.13854,
+    "timesteps": 200000
+  },
+  {
+    "run": 9,
+    "lr": 0.0003,
+    "gamma": 0.99,
+    "n_steps": 512,
+    "ent": 0.0,
+    "note": "Low LR + short rollouts",
+    "algo": "REINFORCE",
+    "mean_reward": -0.95455,
+    "std_reward": 0.16574,
+    "timesteps": 200000
+  },
+  {
+    "run": 10,
+    "lr": 0.001,
+    "gamma": 0.97,
+    "n_steps": 2048,
+    "ent": 0.02,
+    "note": "Higher entropy + mid gamma",
+    "algo": "REINFORCE",
+    "mean_reward": -1.01963,
+    "std_reward": 0.19496,
+    "timesteps": 200000
+  }
+]
